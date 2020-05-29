@@ -11,6 +11,7 @@ This is an object representing an event that ACM hosts. You can add, modify, del
 ### The Event Object
 
 Represents one specific event that ACM hosts.
+
 #### Attributes
 ---
 **title**, _string_
@@ -48,6 +49,19 @@ The list of tags that are associated with the event. Examples of tags are "Socia
 The URL to the splash page generated for the event.
 
 ---
+
+```json
+The Event Object:
+
+{
+    "title": "watch garrett chug ketchup",
+    "location": "Garrett's House",
+    "startTime": "2020-05-25T22:00:00.000Z",
+    "endTime": "2020-05-26T00:00:00.000Z",
+    "checkIn": "ketchupChug",
+    "url": "acmsplash1.com"
+}
+```
 ##### 
 ### Retrieve Event
 
